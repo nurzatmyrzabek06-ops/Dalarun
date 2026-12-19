@@ -1,0 +1,432 @@
+[
+  {
+    "model": "Aiganym",
+    "meshes": 70,
+    "triangles": 19236,
+    "size_m": [
+      0.623,
+      0.347,
+      1.898
+    ],
+    "materials": [
+      "DR_Brass",
+      "DR_DarkWood",
+      "DR_Eye",
+      "DR_EyeWhite",
+      "DR_Fur",
+      "DR_Gold",
+      "DR_Hair",
+      "DR_Indigo",
+      "DR_Leather",
+      "DR_SkinLight"
+    ],
+    "joints": [
+      "Rig_FootL",
+      "Rig_FootR",
+      "Rig_ForearmL",
+      "Rig_ForearmR",
+      "Rig_Head",
+      "Rig_Hips",
+      "Rig_ShinL",
+      "Rig_ShinR",
+      "Rig_ThighL",
+      "Rig_ThighR",
+      "Rig_Torso",
+      "Rig_UpperArmL",
+      "Rig_UpperArmR"
+    ]
+  },
+  {
+    "model": "Altyn",
+    "meshes": 73,
+    "triangles": 19740,
+    "size_m": [
+      0.623,
+      0.347,
+      2.053
+    ],
+    "materials": [
+      "DR_Brass",
+      "DR_Cream",
+      "DR_DarkWood",
+      "DR_Eye",
+      "DR_EyeWhite",
+      "DR_Fur",
+      "DR_Gold",
+      "DR_Hair",
+      "DR_Indigo",
+      "DR_Leather",
+      "DR_SkinLight",
+      "DR_Wine"
+    ],
+    "joints": [
+      "Rig_FootL",
+      "Rig_FootR",
+      "Rig_ForearmL",
+      "Rig_ForearmR",
+      "Rig_Head",
+      "Rig_Hips",
+      "Rig_ShinL",
+      "Rig_ShinR",
+      "Rig_ThighL",
+      "Rig_ThighR",
+      "Rig_Torso",
+      "Rig_UpperArmL",
+      "Rig_UpperArmR"
+    ]
+  },
+  {
+    "model": "Arch",
+    "meshes": 1,
+    "triangles": 20628,
+    "size_m": [
+      2.44,
+      0.6,
+      2.346
+    ],
+    "materials": [
+      "DR_Brass",
+      "DR_Gold",
+      "DR_Sandstone",
+      "DR_Tile",
+      "DR_Wood"
+    ],
+    "joints": []
+  },
+  {
+    "model": "Arlan",
+    "meshes": 73,
+    "triangles": 20524,
+    "size_m": [
+      0.705,
+      0.43,
+      1.898
+    ],
+    "materials": [
+      "DR_Brass",
+      "DR_Cream",
+      "DR_DarkWood",
+      "DR_Eye",
+      "DR_EyeWhite",
+      "DR_Fur",
+      "DR_Gold",
+      "DR_Hair",
+      "DR_Leather",
+      "DR_Skin",
+      "DR_SkinLight"
+    ],
+    "joints": [
+      "Rig_FootL",
+      "Rig_FootR",
+      "Rig_ForearmL",
+      "Rig_ForearmR",
+      "Rig_Head",
+      "Rig_Hips",
+      "Rig_ShinL",
+      "Rig_ShinR",
+      "Rig_ThighL",
+      "Rig_ThighR",
+      "Rig_Torso",
+      "Rig_UpperArmL",
+      "Rig_UpperArmR"
+    ]
+  },
+  {
+    "model": "Batyr",
+    "meshes": 69,
+    "triangles": 19580,
+    "size_m": [
+      0.705,
+      0.347,
+      1.898
+    ],
+    "materials": [
+      "DR_Brass",
+      "DR_Cream",
+      "DR_DarkWood",
+      "DR_Eye",
+      "DR_EyeWhite",
+      "DR_Fur",
+      "DR_Gold",
+      "DR_Hair",
+      "DR_Leather",
+      "DR_Skin",
+      "DR_SkinLight",
+      "DR_Wine"
+    ],
+    "joints": [
+      "Rig_FootL",
+      "Rig_FootR",
+      "Rig_ForearmL",
+      "Rig_ForearmR",
+      "Rig_Head",
+      "Rig_Hips",
+      "Rig_ShinL",
+      "Rig_ShinR",
+      "Rig_ThighL",
+      "Rig_ThighR",
+      "Rig_Torso",
+      "Rig_UpperArmL",
+      "Rig_UpperArmR"
+    ]
+  },
+  {
+    "model": "Cart",
+    "meshes": 1,
+    "triangles": 32828,
+    "size_m": [
+      1.54,
+      3.117,
+      1.53
+    ],
+    "materials": [
+      "DR_Brass",
+      "DR_Cream",
+      "DR_DarkWood",
+      "DR_Gold",
+      "DR_Iron",
+      "DR_Leather",
+      "DR_Rug",
+      "DR_Teal",
+      "DR_Wine",
+      "DR_Wood"
+    ],
+    "joints": []
+  },
+  {
+    "model": "Coin",
+    "meshes": 1,
+    "triangles": 6234,
+    "size_m": [
+      0.52,
+      0.156,
+      0.52
+    ],
+    "materials": [
+      "DR_Brass",
+      "DR_Gold"
+    ],
+    "joints": []
+  },
+  {
+    "model": "Cow",
+    "meshes": 1,
+    "triangles": 3720,
+    "size_m": [
+      2.538,
+      0.683,
+      1.719
+    ],
+    "materials": [
+      "DR_DarkWood",
+      "DR_Eye",
+      "DR_Fur",
+      "DR_Hair",
+      "DR_Ivory"
+    ],
+    "joints": []
+  },
+  {
+    "model": "Erzhan",
+    "meshes": 66,
+    "triangles": 18260,
+    "size_m": [
+      0.658,
+      0.347,
+      1.898
+    ],
+    "materials": [
+      "DR_Brass",
+      "DR_Cream",
+      "DR_DarkWood",
+      "DR_Eye",
+      "DR_EyeWhite",
+      "DR_Fur",
+      "DR_Gold",
+      "DR_Hair",
+      "DR_Leather",
+      "DR_Skin",
+      "DR_SkinLight",
+      "DR_Teal"
+    ],
+    "joints": [
+      "Rig_FootL",
+      "Rig_FootR",
+      "Rig_ForearmL",
+      "Rig_ForearmR",
+      "Rig_Head",
+      "Rig_Hips",
+      "Rig_ShinL",
+      "Rig_ShinR",
+      "Rig_ThighL",
+      "Rig_ThighR",
+      "Rig_Torso",
+      "Rig_UpperArmL",
+      "Rig_UpperArmR"
+    ]
+  },
+  {
+    "model": "Fence",
+    "meshes": 1,
+    "triangles": 180,
+    "size_m": [
+      4.2,
+      0.138,
+      1.15
+    ],
+    "materials": [
+      "DR_DarkWood",
+      "DR_Wood"
+    ],
+    "joints": []
+  },
+  {
+    "model": "GrassTuft",
+    "meshes": 1,
+    "triangles": 105,
+    "size_m": [
+      0.73,
+      0.617,
+      0.448
+    ],
+    "materials": [
+      "DR_GrassBlade"
+    ],
+    "joints": []
+  },
+  {
+    "model": "Horse",
+    "meshes": 1,
+    "triangles": 3480,
+    "size_m": [
+      2.789,
+      0.76,
+      2.259
+    ],
+    "materials": [
+      "DR_DarkWood",
+      "DR_Eye",
+      "DR_Hair",
+      "DR_Leather",
+      "DR_Wine"
+    ],
+    "joints": []
+  },
+  {
+    "model": "Magnet",
+    "meshes": 1,
+    "triangles": 1640,
+    "size_m": [
+      0.609,
+      0.164,
+      0.55
+    ],
+    "materials": [
+      "DR_Brass",
+      "DR_Iron",
+      "DR_RedEnamel"
+    ],
+    "joints": []
+  },
+  {
+    "model": "Mountains",
+    "meshes": 1,
+    "triangles": 12672,
+    "size_m": [
+      149.76,
+      31.68,
+      21.164
+    ],
+    "materials": [
+      "DR_Mountain",
+      "DR_Snow"
+    ],
+    "joints": []
+  },
+  {
+    "model": "Rock",
+    "meshes": 1,
+    "triangles": 1494,
+    "size_m": [
+      1.695,
+      1.424,
+      1.302
+    ],
+    "materials": [
+      "DR_Grass",
+      "DR_Stone"
+    ],
+    "joints": []
+  },
+  {
+    "model": "Sheep",
+    "meshes": 1,
+    "triangles": 6672,
+    "size_m": [
+      1.673,
+      0.518,
+      1.133
+    ],
+    "materials": [
+      "DR_Canvas",
+      "DR_DarkWood",
+      "DR_Eye",
+      "DR_Hair"
+    ],
+    "joints": []
+  },
+  {
+    "model": "Shield",
+    "meshes": 1,
+    "triangles": 9412,
+    "size_m": [
+      0.54,
+      0.238,
+      0.671
+    ],
+    "materials": [
+      "DR_Brass",
+      "DR_Gold",
+      "DR_Tile"
+    ],
+    "joints": []
+  },
+  {
+    "model": "Sign",
+    "meshes": 1,
+    "triangles": 2084,
+    "size_m": [
+      1.404,
+      0.362,
+      1.44
+    ],
+    "materials": [
+      "DR_Gold",
+      "DR_Ivory",
+      "DR_Teal"
+    ],
+    "joints": []
+  },
+  {
+    "model": "Yurt",
+    "meshes": 1,
+    "triangles": 10388,
+    "size_m": [
+      3.67,
+      3.735,
+      2.444
+    ],
+    "materials": [
+      "DR_Brass",
+      "DR_Canvas",
+      "DR_DarkWood",
+      "DR_Fur",
+      "DR_Gold",
+      "DR_Leather",
+      "DR_Teal",
+      "DR_Wine",
+      "DR_Wood"
+    ],
+    "joints": []
+  }
+]
